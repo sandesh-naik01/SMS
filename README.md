@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Student Management System (MERN Stack)
 
 A full-stack web application for the Academic Department to manage student records with role-based access for Admin, Teachers, and Students.
@@ -205,3 +206,7 @@ app.use(express.static(path.join(__dirname, '../client/build')));
 app.get('*', (req, res) => res.sendFile(path.join(__dirname, '../client/build/index.html')));
 ```
 Then run `npm run build` in the client folder.
+=======
+# Sms
+student management system
+>>>>>>> f1b5531d729fa27a1fc8a2773e7ef7e7a963c587
