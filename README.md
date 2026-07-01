@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎓 Student Management System (MERN Stack)
 
 A full-stack web application for the Academic Department to manage student records with role-based access for Admin, Teachers, and Students.
